@@ -33,7 +33,7 @@ I handle chat logic in [`mcp_client.py`](./mcp_client.py).
 ## Quick start
 
 ### Prerequisites
-- Python 3.8+
+- Python 3.10+
 - Ollama installed and running
 - The `qwen3:4b-instruct` model (or modify the code for your preferred model in [`mcp_client.py`](./mcp_client.py))
 

@@ -28,7 +28,8 @@ async def main(model: str):
         print('Available tools:')
         for tool in mcp_tools:
             print(f'\t- {tool.name}')
-            print(f'\t  {tool.description.split("\n")[0]}')
+            tool_desc = (tool.description or '').split('\n')[0]
+            print(f'\t  {tool_desc}')
 
         # Convert MCP tools to Ollama function calling format.
         # If you want to create MCP client from scratch for another LLM provider,
